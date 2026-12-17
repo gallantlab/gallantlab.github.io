@@ -1,0 +1,44 @@
+{
+  "autoflatten": {
+    "last_month": 215,
+    "last_month_short": "215",
+    "link": "https://pepy.tech/projects/autoflatten",
+    "total": "11k",
+    "updated": "2026-12-16"
+  },
+  "cottoncandy": {
+    "last_month": 115,
+    "last_month_short": "115",
+    "link": "https://pepy.tech/projects/cottoncandy",
+    "total": "114k",
+    "updated": "2026-12-16"
+  },
+  "himalaya": {
+    "last_month": 6036,
+    "last_month_short": "6k",
+    "link": "https://pepy.tech/projects/himalaya",
+    "total": "145k",
+    "updated": "2026-12-16"
+  },
+  "pycortex": {
+    "last_month": 1812,
+    "last_month_short": "1.8k",
+    "link": "https://pepy.tech/projects/pycortex",
+    "total": "130k",
+    "updated": "2026-12-16"
+  },
+  "pymoten": {
+    "last_month": 323,
+    "last_month_short": "323",
+    "link": "https://pepy.tech/projects/pymoten",
+    "total": "31k",
+    "updated": "2026-12-16"
+  },
+  "voxelwise_tutorials": {
+    "last_month": 155,
+    "last_month_short": "155",
+    "link": "https://pepy.tech/projects/voxelwise_tutorials",
+    "total": "27k",
+    "updated": "2026-12-16"
+  }
+}
